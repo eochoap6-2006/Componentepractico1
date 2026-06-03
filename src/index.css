@@ -1,0 +1,139 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #0f0f14;
+  color: #e0e0e0;
+}
+
+
+.navbar {
+  background-color: #0a0a0f;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1e1e2e;
+}
+
+.navbar-logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ff6b35;
+}
+
+.navbar-links a {
+  color: #aaa;
+  text-decoration: none;
+  margin-left: 24px;
+  font-size: 14px;
+}
+
+.navbar-links a:hover {
+  color: #ff6b35;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.hero h2 span {
+  color: #ff6b35;
+}
+
+.hero-sub {
+  font-size: 16px;
+  color: #888;
+  margin-bottom: 32px;
+}
+
+.hero-visitas {
+  font-size: 13px;
+  color: #555;
+  margin-top: 20px;
+}
+
+.hero-visitas strong {
+  color: #ff6b35;
+}
+
+
+.footer {
+  background-color: #0a0a0f;
+  color: #444;
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 13px;
+  border-top: 1px solid #1e1e2e;
+}
+
+.footer span {
+  color: #ff6b35;
+}
+
+
+#seccion-js {
+  background-color: #0f0f14;
+  padding: 30px 20px;
+  text-align: center;
+  border-top: 2px solid #ff6b35;
+}
+
+.label-js {
+  color: #888;
+  margin-bottom: 16px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+#seccion-js button {
+  background: #1e1e2e;
+  color: #ccc;
+  border: 1px solid #444;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 4px;
+  font-size: 13px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+#btn-saludo {
+  background: #ff6b35 !important;
+  color: white !important;
+  border: none !important;
+}
+
+#texto-respuesta {
+  color: #ff6b35;
+  margin-top: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  min-height: 22px;
+}
+
+
+@media (max-width: 600px) {
+  .hero h2 {
+    font-size: 28px;
+  }
+
+  .navbar {
+    padding: 12px 16px;
+  }
+}

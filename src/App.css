@@ -1,0 +1,163 @@
+
+.btn-primario {
+  background-color: #ff6b35;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.btn-primario:hover {
+  background-color: #e5541f;
+}
+
+
+.mensaje-hero {
+  margin-top: 20px;
+  background-color: #1a1a2e;
+  border-left: 3px solid #ff6b35;
+  color: #e0e0e0;
+  padding: 12px 20px;
+  display: inline-block;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+
+.seccion-temas {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #0a0a0f;
+}
+
+.seccion-temas h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.seccion-temas > p {
+  color: #666;
+  margin-bottom: 40px;
+  font-size: 14px;
+}
+
+.grilla-tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+
+.tarjeta {
+  background-color: #131320;
+  border: 1px solid #1e1e2e;
+  border-radius: 8px;
+  padding: 24px 18px;
+  width: 200px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.tarjeta:hover {
+  border-color: #ff6b35;
+}
+
+.tarjeta.activa {
+  border-color: #ff6b35;
+  background-color: #1a1008;
+}
+
+.tarjeta-icono {
+  font-size: 34px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.tarjeta h3 {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.tarjeta p {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.tarjeta-nivel {
+  font-size: 11px;
+  color: #555;
+  margin-top: 4px;
+}
+
+.tarjeta-seleccionado {
+  color: #ff6b35;
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.seccion-contacto {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.seccion-contacto h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.seccion-contacto > p {
+  color: #666;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+.form-fila {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.input-email {
+  padding: 11px 14px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #2a2a3e;
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  width: 240px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.input-email:focus {
+  outline: none;
+  border-color: #ff6b35;
+}
+
+.texto-exito {
+  color: #4caf50;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.texto-error {
+  color: #e74c3c;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .tarjeta { width: 150px; }
+}
